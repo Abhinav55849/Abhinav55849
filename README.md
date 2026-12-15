@@ -1,131 +1,157 @@
 <!-- =========================================================
-     ABHINAV SINGH | GITHUB PROFILE README
+     ABHINAV SINGH | GITHUB PROFILE README  (Terminal layout)
      Repo: Abhinav55849/Abhinav55849
-     Theme: Black · Crimson Red · Violet Purple
-     (#0A0A0F · #E11D48 · #7C3AED · #A855F7)
+     Theme: Black · Crimson #E11D48 · Violet #7C3AED
 ========================================================== -->
 
-<!-- ============ HEADER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0A0A0F,50:7C3AED,100:E11D48&height=230&section=header&text=Abhinav%20Singh&fontSize=56&fontColor=FFFFFF&fontAlignY=40&desc=AI%20%2F%20ML%20Engineering%20Student&descAlignY=62&descSize=18&animation=fadeIn" width="100%" alt="Abhinav Singh banner"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:0A0A0F,60:7C3AED,100:E11D48&height=200&section=header&text=ABHINAV%20SINGH&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=%3E%20AI%20%2F%20ML%20Engineering%20Student&descAlignY=60&descSize=18" width="100%" alt="banner"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1200&color=E11D48&center=true&vCenter=true&width=640&height=40&lines=Machine+Learning+%7C+NLP+%7C+Computer+Vision;Exploring+Reinforcement+Learning;Building+LLM-Powered+Applications;Learn+%E2%86%92+Build+%E2%86%92+Improve" alt="Typing intro"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/Abhinav55849"><img src="https://img.shields.io/badge/GitHub-Abhinav55849-0A0A0F?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://linkedin.com/in/abhinav55849"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://leetcode.com/u/Abhinav55849/"><img src="https://img.shields.io/badge/LeetCode-Profile-A855F7?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-  <a href="mailto:abhinavsingh55849@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-E11D48?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=Abhinav55849&label=Views&color=E11D48&style=flat-square" alt="Profile views"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=E11D48&center=true&vCenter=true&width=620&height=40&lines=%24+python+train.py+--model+future;%24+building+LLM-powered+apps;%24+exploring+reinforcement+learning;%24+learn+%7C+build+%7C+repeat" alt="typing"/>
 
 <br/>
 
-## ✦ About Me
+<a href="https://github.com/Abhinav55849"><img src="https://img.shields.io/badge/GITHUB-0A0A0F?style=for-the-badge&logo=github&logoColor=E11D48&labelColor=0A0A0F&color=E11D48" alt="GitHub"/></a>
+<a href="https://linkedin.com/in/abhinav55849"><img src="https://img.shields.io/badge/LINKEDIN-0A0A0F?style=for-the-badge&logo=linkedin&logoColor=A855F7&labelColor=0A0A0F&color=7C3AED" alt="LinkedIn"/></a>
+<a href="https://leetcode.com/u/Abhinav55849/"><img src="https://img.shields.io/badge/LEETCODE-0A0A0F?style=for-the-badge&logo=leetcode&logoColor=E11D48&labelColor=0A0A0F&color=E11D48" alt="LeetCode"/></a>
+<a href="mailto:abhinavsingh55849@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0A0A0F?style=for-the-badge&logo=gmail&logoColor=A855F7&labelColor=0A0A0F&color=7C3AED" alt="Email"/></a>
 
-> Hi, I'm **Abhinav** 👋 — a B.Tech CSE (AI & ML) student at **BIST, RGPV** *(Class of 2028)*.
-> I like turning ML, computer vision, NLP and LLM ideas into practical, usable applications.
-
-|  |  |
-|:--|:--|
-| 🔭 **Building** | [AI Gym Coach](https://github.com/Abhinav55849/AI-Gym-Coach) |
-| 🌱 **Learning** | Generative AI · DSA · FastAPI backend |
-| 🧠 **Interested in** | Machine Learning · NLP · Computer Vision · Reinforcement Learning |
-| 💬 **Ask me about** | Python, ML projects, computer vision, LLM apps |
-| 🎯 **Goal** | AI Engineer building useful, reliable AI systems |
+</div>
 
 <br/>
 
-## ✦ Tech Stack
+<!-- ======================= ABOUT ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7C3AED&height=34&section=header&text=%2F%2F%20about.js&fontSize=15&fontColor=FFFFFF&fontAlign=12" width="100%" alt="about"/>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,fastapi,streamlit,supabase,opencv,sklearn,pandas,numpy,git,github,vscode&perline=12&theme=dark" alt="Core tech stack"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-  <img src="https://img.shields.io/badge/MediaPipe-7C3AED?style=flat-square&logo=google&logoColor=white" alt="MediaPipe"/>
-  <img src="https://img.shields.io/badge/Groq-E11D48?style=flat-square&logoColor=white" alt="Groq"/>
-  <img src="https://img.shields.io/badge/Agno-A855F7?style=flat-square&logoColor=white" alt="Agno"/>
-</p>
-
-<br/>
-
-## ✦ Featured Projects
-
-<p align="center">
-  <a href="https://github.com/Abhinav55849/AI-Gym-Coach"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhinav55849&repo=AI-Gym-Coach&bg_color=0A0A0F&title_color=E11D48&text_color=E5E7EB&icon_color=A855F7&border_color=3B0764" alt="AI Gym Coach"/></a>
-  <a href="https://github.com/Abhinav55849/Flappy-Bird-RL-Agent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhinav55849&repo=Flappy-Bird-RL-Agent&bg_color=0A0A0F&title_color=E11D48&text_color=E5E7EB&icon_color=A855F7&border_color=3B0764" alt="Flappy Bird RL Agent"/></a>
-</p>
-<p align="center">
-  <a href="https://github.com/Abhinav55849/SnapClass"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhinav55849&repo=SnapClass&bg_color=0A0A0F&title_color=E11D48&text_color=E5E7EB&icon_color=A855F7&border_color=3B0764" alt="SnapClass"/></a>
-  <a href="https://github.com/Abhinav55849/AI-YouTube-Video-Analyzer"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Abhinav55849&repo=AI-YouTube-Video-Analyzer&bg_color=0A0A0F&title_color=E11D48&text_color=E5E7EB&icon_color=A855F7&border_color=3B0764" alt="AI YouTube Video Analyzer"/></a>
-</p>
-
-<details>
-<summary><b>📂 See all projects</b></summary>
-<br/>
-
-| Project | What it does | Stack |
-|:--|:--|:--|
-| 🏋️ [AI Gym Coach](https://github.com/Abhinav55849/AI-Gym-Coach) | Real-time posture tracking, rep counting & form feedback | `Python` `OpenCV` `MediaPipe` `Streamlit` |
-| 🐦 [Flappy Bird RL Agent](https://github.com/Abhinav55849/Flappy-Bird-RL-Agent) | RL agent built around Deep Q-Networks | `Python` `DQN` `RNN` |
-| 🎓 [SnapClass](https://github.com/Abhinav55849/SnapClass) | Smart attendance with face + voice verification | `Streamlit` `Supabase` `OpenCV` |
-| 🎬 [AI YouTube Video Analyzer](https://github.com/Abhinav55849/AI-YouTube-Video-Analyzer) | Video summaries & timestamp-based breakdowns | `Agno` `Groq` |
-| 📝 [Text Summarizer](https://github.com/Abhinav55849/Text-Summarizer) | Abstractive summarization using T5-base | `FastAPI` `Transformers` `T5` |
-| 🛒 [Smart Cart Clustering](https://github.com/Abhinav55849/Smart-Cart-Clustering) | Customer segmentation with K-Means | `Pandas` `scikit-learn` |
-
-</details>
+```js
+const abhinav = {
+  role:       "B.Tech CSE (AI & ML) Student",
+  college:    "BIST, RGPV  |  Class of 2028",
+  building:   "AI Gym Coach",
+  learning:   ["Generative AI", "DSA", "FastAPI"],
+  interests:  ["ML", "NLP", "Computer Vision", "Reinforcement Learning"],
+  askMeAbout: ["Python", "ML projects", "LLM apps"],
+  goal:       "Build useful, reliable AI systems",
+};
+```
 
 <br/>
 
-## ✦ GitHub Stats
+<!-- ======================= STACK ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:E11D48&height=34&section=header&text=%2F%2F%20stack.config&fontSize=15&fontColor=FFFFFF&fontAlign=14" width="100%" alt="stack"/>
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Abhinav55849&show_icons=true&hide_border=true&bg_color=0A0A0F&title_color=E11D48&text_color=E5E7EB&icon_color=A855F7&ring_color=E11D48&rank_icon=github" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhinav55849&layout=compact&hide_border=true&bg_color=0A0A0F&title_color=E11D48&text_color=E5E7EB&langs_count=8" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com/?user=Abhinav55849&hide_border=true&background=0A0A0F&ring=E11D48&fire=A855F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E11D48&sideLabels=A855F7&dates=9CA3AF" alt="Contribution streak"/>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abhinav55849&bg_color=0A0A0F&color=E11D48&line=A855F7&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true" alt="Contribution graph"/>
-</p>
+<table width="100%">
+  <tr>
+    <td width="22%"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,mysql&theme=dark" alt="languages"/></td>
+  </tr>
+  <tr>
+    <td><b>Data & ML</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,opencv&theme=dark" alt="ml"/>
+      <img src="https://img.shields.io/badge/MediaPipe-0A0A0F?style=flat-square&logo=google&logoColor=A855F7&labelColor=0A0A0F&color=7C3AED" alt="MediaPipe"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>GenAI & NLP</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Hugging%20Face-0A0A0F?style=flat-square&logo=huggingface&logoColor=FFD21E&labelColor=0A0A0F&color=E11D48" alt="Hugging Face"/>
+      <img src="https://img.shields.io/badge/Transformers-0A0A0F?style=flat-square&labelColor=0A0A0F&color=7C3AED" alt="Transformers"/>
+      <img src="https://img.shields.io/badge/Groq-0A0A0F?style=flat-square&labelColor=0A0A0F&color=E11D48" alt="Groq"/>
+      <img src="https://img.shields.io/badge/Agno-0A0A0F?style=flat-square&labelColor=0A0A0F&color=7C3AED" alt="Agno"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend & Apps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=fastapi,streamlit,supabase&theme=dark" alt="backend"/></td>
+  </tr>
+  <tr>
+    <td><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="tools"/></td>
+  </tr>
+</table>
 
 <br/>
 
-## ✦ Certifications
+<!-- ======================= PROJECTS ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7C3AED&height=34&section=header&text=%2F%2F%20projects%2F&fontSize=15&fontColor=FFFFFF&fontAlign=11" width="100%" alt="projects"/>
 
-- 🟥 **JavaScript Essentials 1** — Cisco Networking Academy
-- ☁️ **Cloud Computing** — Microsoft
-- 💻 **C Programming Basics** — Simplilearn
-
-<!-- Add more only after earning them, e.g.:
-- 🤖 **Azure AI Studio** — [Verify](link)
-- 🐍 **CS50P** — [Verify](link)
--->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏋️ <a href="https://github.com/Abhinav55849/AI-Gym-Coach">AI Gym Coach</a></h3>
+      <p>Real-time posture tracking, rep counting and exercise form feedback.</p>
+      <code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>Streamlit</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐦 <a href="https://github.com/Abhinav55849/Flappy-Bird-RL-Agent">Flappy Bird RL Agent</a></h3>
+      <p>Reinforcement learning agent built around Deep Q-Networks.</p>
+      <code>Python</code> <code>DQN</code> <code>RNN</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🎓 <a href="https://github.com/Abhinav55849/SnapClass">SnapClass</a></h3>
+      <p>Smart attendance with face and voice verification.</p>
+      <code>Streamlit</code> <code>Supabase</code> <code>OpenCV</code>
+    </td>
+    <td valign="top">
+      <h3>🎬 <a href="https://github.com/Abhinav55849/AI-YouTube-Video-Analyzer">YouTube Video Analyzer</a></h3>
+      <p>Video summaries and timestamp-based breakdowns.</p>
+      <code>Agno</code> <code>Groq</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>📝 <a href="https://github.com/Abhinav55849/Text-Summarizer">Text Summarizer</a></h3>
+      <p>Abstractive text summarization using T5-base.</p>
+      <code>FastAPI</code> <code>Transformers</code> <code>T5</code>
+    </td>
+    <td valign="top">
+      <h3>🛒 <a href="https://github.com/Abhinav55849/Smart-Cart-Clustering">Smart Cart Clustering</a></h3>
+      <p>Customer segmentation using K-Means clustering.</p>
+      <code>Pandas</code> <code>scikit-learn</code>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-## ✦ Let's Connect
+<!-- ======================= STATS ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,100:E11D48&height=34&section=header&text=%2F%2F%20stats.log&fontSize=15&fontColor=FFFFFF&fontAlign=11" width="100%" alt="stats"/>
 
-<p align="center">
-  I'm always up for learning, collaborating, and chatting with people working in AI and software.
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://linkedin.com/in/abhinav55849"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:abhinavsingh55849@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-E11D48?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Abhinav55849&show_icons=true&hide_border=true&bg_color=0A0A0F&title_color=E11D48&text_color=E5E7EB&icon_color=A855F7&ring_color=E11D48&rank_icon=github" alt="stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhinav55849&layout=compact&hide_border=true&bg_color=0A0A0F&title_color=E11D48&text_color=E5E7EB&langs_count=8" alt="langs"/>
 
-<p align="center"><i>"Build consistently. Learn continuously. Improve every day."</i></p>
+<img width="80%" src="https://streak-stats.demolab.com/?user=Abhinav55849&hide_border=true&background=0A0A0F&ring=E11D48&fire=A855F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E11D48&sideLabels=A855F7&dates=9CA3AF" alt="streak"/>
 
-<!-- ============ FOOTER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E11D48,50:7C3AED,100:0A0A0F&height=110&section=footer" width="100%" alt="Footer"/>
-</p>
+</div>
+
+<br/>
+
+<!-- ======================= CERTS ======================= -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,100:7C3AED&height=34&section=header&text=%2F%2F%20certifications&fontSize=15&fontColor=FFFFFF&fontAlign=15" width="100%" alt="certs"/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Cisco-JavaScript%20Essentials%201-0A0A0F?style=for-the-badge&labelColor=0A0A0F&color=E11D48" alt="Cisco"/>
+<img src="https://img.shields.io/badge/Microsoft-Cloud%20Computing-0A0A0F?style=for-the-badge&labelColor=0A0A0F&color=7C3AED" alt="Microsoft"/>
+<img src="https://img.shields.io/badge/Simplilearn-C%20Programming%20Basics-0A0A0F?style=for-the-badge&labelColor=0A0A0F&color=E11D48" alt="Simplilearn"/>
+
+</div>
+
+<!-- Add more only after earning them:
+Azure AI Studio, CS50P -->
+
+<br/>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&size=15&pause=2000&color=A855F7&center=true&vCenter=true&width=560&lines=%22Build+consistently.+Learn+continuously.+Improve+every+day.%22" alt="quote"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,50:7C3AED,100:0A0A0F&height=70&section=footer&text=Let's%20build%20something%20together&fontSize=16&fontColor=FFFFFF&fontAlignY=45" width="100%" alt="footer"/>
