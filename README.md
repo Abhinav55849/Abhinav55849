@@ -6,6 +6,10 @@
 
 <br/>
 
+![Profile views](https://komarev.com/ghpvc/?username=Abhinav55849&color=2F81F7&style=flat-square&label=Profile+views)
+[![Followers](https://img.shields.io/github/followers/Abhinav55849?style=flat-square&label=Followers)](https://github.com/Abhinav55849?tab=followers)
+![Open to](https://img.shields.io/badge/Open%20to-ML%2FAI%20Internship%202027-2ea44f?style=flat-square)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/abhinav55849)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Abhinav55849/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhinavsingh55849@gmail.com)
@@ -23,10 +27,22 @@ B.Tech CSE (AI & ML) student at **BIST** (affiliated with RGPV), graduating in *
 - 💬 **Ask me about:** Python, ML projects, computer vision, LLM apps
 - 🎯 **Goal:** become an AI Engineer and build useful, reliable AI systems
 
+## 💼 Experience
+
+### Machine Learning Intern (Part-time) · Attenomy
+`Oct 2026 – Present`
+
+- Built a telemetry **anomaly-detection** workflow on a 25,000-row dataset with leak-free preprocessing and stratified splits.
+- Trained and tuned **LightGBM** and **XGBoost** models, compared against baselines with metrics suited to imbalanced data.
+- Explained predictions with **SHAP**; kept work reproducible with Joblib, atomic commits, pytest and Ruff.
+
 ## 🛠️ Tech Stack
 
 **Languages**<br/>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Data Science & ML**<br/>
@@ -36,6 +52,13 @@ B.Tech CSE (AI & ML) student at **BIST** (affiliated with RGPV), graduating in *
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white)
 
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square)
+![XGBoost](https://img.shields.io/badge/XGBoost-1A6FB0?style=flat-square)
+![SHAP](https://img.shields.io/badge/SHAP-8E44AD?style=flat-square)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+
 **Generative AI & NLP**<br/>
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Transformers](https://img.shields.io/badge/Transformers-FF9D00?style=flat-square)
@@ -43,6 +66,11 @@ B.Tech CSE (AI & ML) student at **BIST** (affiliated with RGPV), graduating in *
 ![Agno](https://img.shields.io/badge/Agno-111111?style=flat-square)
 
 **Frameworks & Tools**<br/>
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
@@ -61,27 +89,27 @@ Real-time posture tracking, rep counting and exercise form feedback.<br/><br/>
 </td>
 <td width="50%" valign="top">
 <h3>🐦 <a href="https://github.com/Abhinav55849/Flappy-Bird-RL-Agent">Flappy Bird RL Agent</a></h3>
-Reinforcement learning agent built around Deep Q-Networks.<br/><br/>
-<code>Python</code> <code>DQN</code> <code>RNN</code>
+Trained for 90,000+ episodes; best reward rose from -6.9 to 17.0.<br/><br/>
+<code>Python</code> <code>PyTorch</code> <code>Gymnasium</code> <code>DQN</code>
 </td>
 </tr>
 <tr>
 <td valign="top">
 <h3>📸 <a href="https://github.com/Abhinav55849/SnapClass">SnapClass</a></h3>
-Smart attendance with face and voice verification.<br/><br/>
-<code>Streamlit</code> <code>Supabase</code> <code>OpenCV</code>
+Marks multiple students from one class photo, plus voice attendance.<br/><br/>
+<code>Streamlit</code> <code>dlib</code> <code>SVM</code> <code>Resemblyzer</code> <code>Supabase</code>
 </td>
 <td valign="top">
 <h3>🎬 <a href="https://github.com/Abhinav55849/AI-YouTube-Video-Analyzer">AI YouTube Video Analyzer</a></h3>
-Video summaries and timestamp-based breakdowns.<br/><br/>
-<code>Agno</code> <code>Groq</code>
+Agent that returns a video overview, key timestamps and themes.<br/><br/>
+<code>Agno</code> <code>Groq</code> <code>Qwen3-32B</code> <code>Streamlit</code>
 </td>
 </tr>
 <tr>
 <td valign="top">
 <h3>📝 <a href="https://github.com/Abhinav55849/Text-Summarizer">Text Summarizer</a></h3>
 Abstractive summarization using a T5-base model.<br/><br/>
-<code>FastAPI</code> <code>Transformers</code> <code>T5-base</code>
+<code>FastAPI</code> <code>PyTorch</code> <code>Transformers</code> <code>T5-base</code>
 </td>
 <td valign="top">
 <h3>🛒 <a href="https://github.com/Abhinav55849/Smart-Cart-Clustering">Smart Cart Clustering</a></h3>
@@ -91,11 +119,21 @@ Customer segmentation using K-Means clustering.<br/><br/>
 </tr>
 </table>
 
-## 📊 Coding Activity
+## 📊 Contributions & Coding Activity
 
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abhinav55849&theme=github_dark" width="98%" alt="GitHub profile summary" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhinav55849&theme=github-compact&hide_border=true&area=true" width="98%" alt="Contribution activity graph" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abhinav55849&theme=github_dark" width="49%" alt="GitHub contribution stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abhinav55849&theme=github_dark" width="49%" alt="Top languages" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhinav55849/Abhinav55849/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Abhinav55849/Abhinav55849/output/snake.svg" width="98%" alt="Snake eating my contribution graph" />
+</picture>
 
 <img src="https://streak-stats.demolab.com?user=Abhinav55849&theme=github-dark-blue&hide_border=true" width="49%" alt="GitHub streak" />
 <img src="https://leetcard.jacoblin.cool/Abhinav55849?theme=dark&font=Fira%20Code" width="49%" alt="LeetCode stats" />
@@ -104,6 +142,9 @@ Customer segmentation using K-Means clustering.<br/><br/>
 
 ## 📜 Certifications
 
+- CS50P: Introduction to Programming with Python, Harvard University (2026)
+- Prime (AI/ML), Apna College (2025–2026)
+- 30 Days Power BI Micro Course
 - JavaScript Essentials 1, Cisco Networking Academy
 - Cloud Computing, Microsoft
 - C Programming Basics, Simplilearn
